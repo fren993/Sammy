@@ -5,14 +5,108 @@
 #5a86cb
 #3d5d91
 */
-
+*{
+    box-sizing:border-box;
+}
 body{
+
     color: #f2aebc;
     background-color: #6c0820;
-    background-size:
-    background-repeat: no-repeat;
-    background-image: url(Merry.jpg);
+    padding:0;
+    margin:0;
 
     width:100%;
     height: auto;
+        
+    
+}
+
+img{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-size:100%;
+}
+
+h1{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#6c0820;
+    padding:3px;
+    background-color:#5a86cb;
+    width:400px;
+    margin:auto;
+    border-radius:18px;
+    margin-top: 20px;
+}
+p{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:10px;
+    margin-left:20%;
+    margin-right:20%;
+
+    color:#f2dcdb;
+    background-color:#3d5d91;
+    border-radius:16px;
+    margin-top: 20px;
+}
+.info-card h3{
+    position:relative;
+
+}
+.info-card{
+    display:flex;
+    order:wrap;
+    justify-content:center;
+    padding:0;
+    margin:0;
+    width:400px;
+
+}
+.Links-Index{
+  margin:0;
+
+  display:flex;
+  flex-wrap:wrap;
+  justify-items: flex-start;
+    align-items:center;
+
+  gap: 2em;
+
+  background-color:#f2aebc;
+  color:#3d5d91;
+  width: 90%;
+  height:auto;
+  border-radius:10px
+}
+h3, h2, h4{
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+}
+
+
+.item-desc{
+  padding: 25px;
+  text-align: center;
+}
+.links{
+      display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+.link-pic {
+
+  display:flexbox;
+  justify-content:center;
+  align-content:center;
 }
