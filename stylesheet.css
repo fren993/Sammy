@@ -11,7 +11,7 @@
 body{
 
     color: #f2aebc;
-    background-color: #6c0820;
+    background-color: #f2aebc;
     padding:0;
     margin:0;
 
@@ -109,6 +109,11 @@ h3{
 
   justify-content:center;
   align-content:center;
+}
+hr{
+  background-color: #6c0820;
+  color:#6c0820;
+  stroke-color:#6c0820;
 }
 
 .item-desc{
